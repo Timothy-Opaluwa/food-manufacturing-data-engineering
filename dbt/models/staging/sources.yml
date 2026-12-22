@@ -1,0 +1,125 @@
+version: 2
+
+sources:
+  - name: food_silver
+
+    description: >
+      Validated industrial food manufacturing and
+      experimental food technology datasets.
+
+    database: stellar-polymer-513812-r1
+    schema: food_manufacturing_silver
+
+    tables:
+      - name: beverage_hourly_production
+        description: >
+          Hourly beverage bottling production volumes.
+
+        columns:
+          - name: date
+            data_tests:
+              - not_null
+
+      - name: beverage_daily_operations
+        description: >
+          Daily production volumes, efficiency,
+          operating time and production pauses.
+
+        columns:
+          - name: date
+            data_tests:
+              - not_null
+
+      - name: beverage_hourly_operations
+        description: >
+          Hourly monitored time, operating time,
+          downtime and operational efficiency.
+
+        columns:
+          - name: date
+            data_tests:
+              - not_null
+
+      - name: beverage_downtime_events
+        description: >
+          Individual downtime events and
+          recorded downtime durations.
+
+        columns:
+          - name: downtime_id
+            data_tests:
+              - unique
+              - not_null
+
+      - name: yeast_inline_monitoring
+        description: >
+          High-frequency inline fermentation
+          and process sensor measurements.
+
+        columns:
+          - name: experiment_id
+            data_tests:
+              - not_null
+
+          - name: elapsed_time_h
+            data_tests:
+              - not_null
+
+      - name: yeast_offline_measurements
+        description: >
+          Offline laboratory measurements of yeast
+          cultivation and fermentation performance.
+
+        columns:
+          - name: experiment_id
+            data_tests:
+              - not_null
+
+          - name: elapsed_time_h
+            data_tests:
+              - not_null
+
+      - name: microbial_hpp_measurements
+        description: >
+          Experimental microbial count measurements
+          from High Pressure Processing treatments.
+
+        columns:
+          - name: source_row_number
+            data_tests:
+              - not_null
+
+      - name: microbial_hpp_summary
+        description: >
+          Published microbial log reduction
+          summaries for HPP experiments.
+
+        columns:
+          - name: source_row_number
+            data_tests:
+              - not_null
+
+      - name: microbial_pef_measurements
+        description: >
+          Experimental microbial count measurements
+          from Pulsed Electric Field treatments.
+
+        columns:
+          - name: source_row_number
+            data_tests:
+              - not_null
+
+      - name: product_quality_measurements
+        description: >
+          Long-format strawberry nectar quality
+          measurements across processing treatments
+          and storage periods.
+
+        columns:
+          - name: observation_id
+            data_tests:
+              - not_null
+
+          - name: measurement_id
+            data_tests:
+              - not_null

@@ -1,0 +1,13 @@
+food_manufacturing:
+  target: dev
+
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      project: stellar-polymer-513812-r1
+      dataset: food_manufacturing_gold
+      location: europe-west3
+      threads: 4
+      priority: interactive
+      job_execution_timeout_seconds: 300

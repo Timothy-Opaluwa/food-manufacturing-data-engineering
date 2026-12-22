@@ -1,0 +1,94 @@
+version: 2
+
+models:
+
+  - name: dim_date
+    description: Calendar dimension covering observed beverage dataset dates.
+    columns:
+      - name: date_day
+        data_tests:
+          - unique
+          - not_null
+
+  - name: dim_yeast_experiment
+    description: Experiment dimension for yeast cultivation.
+    columns:
+      - name: experiment_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: dim_processing_method
+    description: Food processing technology dimension.
+    columns:
+      - name: processing_method
+        data_tests:
+          - unique
+          - not_null
+
+  - name: dim_quality_indicator
+    description: Quality indicators with original measurement metadata.
+    columns:
+      - name: measurement_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: fact_beverage_daily_operations
+    columns:
+      - name: date_day
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_day
+
+  - name: fact_beverage_downtime
+    columns:
+      - name: date_day
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_day
+
+  - name: fact_yeast_inline_monitoring
+    columns:
+      - name: experiment_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_yeast_experiment')
+                field: experiment_id
+
+  - name: fact_yeast_offline_measurements
+    columns:
+      - name: experiment_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_yeast_experiment')
+                field: experiment_id
+
+  - name: fact_product_quality
+    columns:
+      - name: measurement_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_quality_indicator')
+                field: measurement_id
+
+      - name: processing_method
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_processing_method')
+                field: processing_method
+
+  - name: mart_yeast_experiment_performance
+    columns:
+      - name: experiment_id
+        data_tests:
+          - unique
+          - not_null

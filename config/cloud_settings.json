@@ -1,0 +1,13 @@
+{
+    "project_id": "stellar-polymer-513812-r1",
+    "location": "europe-west3",
+    "gcs": {
+        "bucket_name": "food-manufacturing-stellar-polymer-513812-r1",
+        "bronze_prefix": "bronze",
+        "silver_prefix": "silver"
+    },
+    "bigquery": {
+        "silver_dataset": "food_manufacturing_silver",
+        "gold_dataset": "food_manufacturing_gold"
+    }
+}

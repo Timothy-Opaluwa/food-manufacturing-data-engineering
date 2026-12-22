@@ -1,0 +1,75 @@
+{
+    "base_url": "https://zenodo.org/records",
+    "raw_data_directory": "data/raw",
+    "datasets": [
+        {
+            "name": "beverage_bottling",
+            "record_id": "18146866",
+            "license": "cc-by-4.0",
+            "files": [
+                {
+                    "filename": "production_raw.xlsx",
+                    "md5": "d9c095d5eba8706ac7dda92af63f5c35"
+                }
+            ]
+        },
+        {
+            "name": "yeast_cultivation",
+            "record_id": "19690248",
+            "license": "cc-by-4.0",
+            "files": [
+                {
+                    "filename": "Dataset.zip",
+                    "md5": "4d67afd3b8af4cb71d250622dc776098",
+                    "extract": true
+                }
+            ]
+        },
+        {
+            "name": "microbial_kinetics",
+            "record_id": "15148228",
+            "license": "cc-by-4.0",
+            "files": [
+                {
+                    "filename": "HPP_MicrobialCount_Cherry_Raspberry_Juice.xlsx",
+                    "md5": "bb6523c0d7094f91bd4659fc5867def6"
+                },
+                {
+                    "filename": "PEF_MicrobialCount_Cherry_Raspberry_Juice.xlsx",
+                    "md5": "be46749f71444c8c041db17a4085ad54"
+                }
+            ]
+        },
+        {
+            "name": "product_quality",
+            "record_id": "14886333",
+            "license": "cc-by-4.0",
+            "files": [
+                {
+                    "filename": "Anthocyanins_Data.xlsx",
+                    "md5": "7935e21e41246841fc9802f4ddebec14"
+                },
+                {
+                    "filename": "Aroma_Data.xlsx",
+                    "md5": "0adc0baaeb39a717ea422ba9a42dd869"
+                },
+                {
+                    "filename": "Color_Data.xlsx",
+                    "md5": "0b87494003475447b5f22d760648a795"
+                },
+                {
+                    "filename": "Enzymes_Data.xlsx",
+                    "md5": "21a2e70901814033797168ceb25836cd"
+                },
+                {
+                    "filename": "Polyphenols_Data.xlsx",
+                    "md5": "77f490f3b4e35ce9a71d4bc43e4323a4"
+                },
+                {
+                    "filename": "Vitamins_Data.xlsx",
+                    "md5": "09de493ee070337efb23f269e7c9f477"
+                }
+            ]
+        }
+    ]
+}
